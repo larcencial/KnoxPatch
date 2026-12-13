@@ -103,6 +103,10 @@ object MainHook : IYukiHookXposedInit {
 
             loadApp(Constants.FIND_MY_MOBILE_PACKAGE_NAME, SAKDisableHooks)
             loadApp(Constants.SAMSUNG_TV_PLUS_PACKAGE_NAME, SAKDisableHooks)
+            // Knox Matrix queries the SAK UID on One UI 9+; without this hook it fails
+            // with FAIL_GET_SAK_UID, which invalidates the SMP push token and makes
+            // Samsung Account receive a REMOTE_LOGOUT push right after signing in.
+            loadApp(Constants.KNOX_MATRIX_SERVICE_PACKAGE_NAME, SAKDisableHooks)
         }
 
         loadApp(Constants.SAMSUNG_HEALTH_PACKAGE_NAME, KnoxSDKHooks)
