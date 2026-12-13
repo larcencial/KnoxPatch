@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name" translatable="false">KnoxPatch</string>
+    <string name="app_name" translatable="false">KP LarcenciaL Fork</string>
     <string name="github" translatable="false">GitHub</string>
 
     <string name="main_switch_off" translatable="false">@string/sesl_switchbar_off_text</string>
